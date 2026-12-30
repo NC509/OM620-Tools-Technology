@@ -14,7 +14,8 @@ Formula: `SS = zα × σD × √L`
 
 Safety stock(SS) == service level coefficient(zα) * the standard deviation of demand(σD) * square root of lead time(L)
 
-......(to be continued)........
+As seen in the "Safety_Stock_Assignment" folder in the "Completed Notebook" python file. We set up the data through cleaning and transforming the necessary values to then calculate the safety stock. To discover more of this in detail, please explore within the "Safety_Stock_Assignment" folder showing assignments 1 and 2. 
+
 
 **Method 2**
 In this method, as seen in assignment 3, we are provided with various lead times for each SKU, so we use this formula to take these varied lead times into consideration. 
@@ -23,7 +24,7 @@ Formula: `SS = zα × √(L × σD² + D × σL²)`
 
 Safety stock(SS) = service level coefficient(zα) * square root of (average Lead time(L) * standard deviation of demand(σD) * average demand(D) * standard deviation of lead time(σL))
 
-......(to be continued)........
+This work can be seen in `"File folder will be made soon"`, where we perform similar steps from the first two assignments, but with more work needed for the set up. In assignment 3 we are provided data through a database that we need to extract using SQL. We do this using the SQLite in VSCode platform to form and extract the datasets we need through queries to then install them into a working python notebook. Again, we use a different safety stock calculation for this kind of data due to varying lead times. To discover more about this assignment please explore the `"File folder will be made soon"`. 
 
 
 ### Results: 
