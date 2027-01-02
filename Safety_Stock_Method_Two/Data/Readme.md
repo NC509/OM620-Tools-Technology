@@ -4,8 +4,19 @@ This data shown in this folder is made from the SQL queries and used within the 
 Datasets: 
 Again, this data is similar to method one, while the difference now is that we have varying lead times between the skus. 
 
-- Lead_time: consists of the sku_number for the item and it's LeadTime measured from production initiation to product completion.
-- Transaction_data: consists of the order_id, sku_number, manufacturing_site, division_code, transaction_date, order_quantity, inventory_type, and unit_price. 
+- Lead_time: consists of:
+  - `sku_number` - Item identification 
+  - `LeadTime` - Time measured from production initiation to product completion.
+
+- Transaction_data: 
+  - `order_id` - Identification of order made for item. 
+  - `sku_number` - Item Identification.
+  - `manufacturing_site` - Four character code showing the location item was manufactured in. 
+  - `division_code` - Four character code showing business division ID.
+  - `transaction_date` - Date where transaction occurred.
+  - `order_quantity` - Product amount ordered.
+  - `inventory_type` - inventory type for product.
+  - `unit_price` - price of product. 
 
 ## Keep in mind!
 The transaction data provided in this folder is only a sample of the data used for the safety stock. If you use the same data, the results will not match due to the original data set used is 1,930,536 observations, while this sample is only 250,000 observations. The data provided is just a representation of the kind of data we are working with. 
